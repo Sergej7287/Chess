@@ -1,6 +1,7 @@
 package model.piece;
 
 import model.Moves;
+import model.piece.coordinates.Coordinate;
 
 public abstract class Piece {
     private final Pieces piece;
